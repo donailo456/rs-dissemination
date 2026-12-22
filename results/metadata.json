@@ -1,0 +1,7 @@
+{
+  "python": "3.14.5",
+  "trials_per_configuration": 120,
+  "base_seed": 20261213,
+  "configurations": 168,
+  "runs": 20160
+}
